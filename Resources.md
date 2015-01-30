@@ -1,3 +1,18 @@
+## Open Source Projects
+Emoticons
+https://www.hipchat.com/emoticons
+### An Adium Message Style based on the HipChat theme. 
+https://github.com/schisamo/hipchat-adium-message-style <br>
+### HipChat Emoticons
+http://www.adiumxtras.com/index.php?a=xtras&xtra_id=8130
+### HipChat emoticons for Adium 
+https://github.com/mindcandy/HipChat-Emoticons
+### HipChat emoticon set for Adium. 
+https://github.com/thepaul/adium-hipchat-emoticons
+### Adds images inline with the message in Adium. 
+https://github.com/GRMrGecko/Adinline
+### Plugin for adium that cleans up HTML input.
+https://github.com/oswell/Adium.HtmlOverXmpp
 
 ## XMPP/Jabber support details
 http://help.hipchat.com/knowledgebase/articles/64377-xmpp-jabber-support-details <br>
@@ -56,6 +71,9 @@ You should now see your HipChat contacts appear in your buddylist.
 7.     Click “Join”
 
 Joining rooms using the “Room List” dialog is not supported since it will not send the proper handle (nickname).
+
+Also please note that if your group is using HipChat Server, the XMPP link in number 3 will not work. Instead, use https://your.hipchat.fqdn.com/account/xmpp﻿ ﻿replacing your.hipchat.fqdn with your servers FQDN. For number 4, please use conf.btf.hipchat.com for HC Server instead of conf.hipchat.com.﻿
+
 ## Known issues
 
 1.     Pidgin sends up user status and idle times in a way that can be misinterpreted by our system. This can result in you being left as 'away' when returning from idle.
