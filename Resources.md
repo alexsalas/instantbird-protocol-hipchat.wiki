@@ -2,7 +2,7 @@
 Emoticons
 https://www.hipchat.com/emoticons
 ### An Adium Message Style based on the HipChat theme. 
-https://github.com/schisamo/hipchat-adium-message-style <br>
+https://github.com/schisamo/hipchat-adium-message-style
 ### HipChat Emoticons
 http://www.adiumxtras.com/index.php?a=xtras&xtra_id=8130
 ### HipChat emoticons for Adium 
